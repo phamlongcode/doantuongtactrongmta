@@ -1,0 +1,4 @@
+Pit Crew Member v1 LOD0, by tevy - CC0 1.0 Universal.
+Source: https://tevy.dev/models/pit-crew
+Asset: https://tevy.dev/models/pit-crew/v1/lod0.glb
+License: https://creativecommons.org/publicdomain/zero/1.0/
