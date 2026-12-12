@@ -1,0 +1,8 @@
+﻿THIRD-PARTY ASSETS
+Car Concept: Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0.
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Adaptation: materials recolored and wheels attached to vehicle physics. See CarConcept-LICENSE.md.
+Khronos and 3D Commerce marks belong to their owners. No endorsement implied.
+Poly Haven: kloppenheim_06_puresky, coast_land_rocks_02, asphalt_02, aerial_grass_rock. CC0.
+https://polyhaven.com/license
+Noto Sans: Google Fonts, SIL Open Font License. See NotoSans-LICENSE.txt.
